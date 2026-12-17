@@ -1,16 +1,17 @@
-## Hi there 👋
+# 👋 Hi, I'm Dimma!
 
-<!--
-**ozed-portfolio/ozed-portfolio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a self-taught data analyst with a background in Banking and finance with experience in financial services, particularly in internal auditing, credit analysis, risk assessment, and internal control evaluation and now building impactful projects in Excel, Power Bi and Sql.
 
-Here are some ideas to get you started:
+## ⚒️ Tools I work with
+- Microsoft Excel
+- Power Bi
+- Sql
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📈 My projects
+- [sales performance dashboard] (....)
+
+## 📖 Currently learning
+- Advance Sql
+
+## 🤝 Let's Connect!
+[www.linkedin.com/in/ozioma-ben-uba-b1ba8326a]
