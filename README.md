@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Dimma!
+# 👋 Hi, I'm Ozed!
 
 I'm a self-taught data analyst with a background in Banking and finance with experience in financial services, particularly in internal auditing, credit analysis, risk assessment, and internal control evaluation and now building impactful projects in Excel, Power Bi and Sql.
 
