@@ -8,7 +8,7 @@ I'm a self-taught data analyst with a background in Banking and finance with exp
 - Sql
 
 ## 📈 My projects
-- [sales performance dashboard] (....)
+- [sales performance dashboard](https://github.com/ozed-portfolio/sales-performance-analysis)
 
 ## 📖 Currently learning
 - Advance Sql
